@@ -196,7 +196,7 @@ class AddMedicinScreen extends StatelessWidget {
                       InkWell(
                         onTap: () {
                           if (model.formKey.currentState!.validate()) {
-                            model.addMedicine();
+                            model.addMedicine(context);
                           }
                         },
                         child: Container(
